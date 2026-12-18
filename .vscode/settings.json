@@ -1,0 +1,19 @@
+{
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "[java]": {
+    "editor.defaultFormatter": "redhat.java",
+    "editor.formatOnSave": true
+  },
+  "[xml]": {
+    "editor.formatOnSave": true
+  },
+  "[css]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "tailwindCSS.experimental.classRegex": [
+    ["addClassNames\\(([^)]*)\\)", "\"([^\"]*)\""],
+    ["addClassName\\(([^)]*)\\)", "\"([^\"]*)\""]
+  ],
+  "java.compile.nullAnalysis.mode": "automatic"
+}

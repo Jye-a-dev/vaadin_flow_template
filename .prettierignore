@@ -1,0 +1,6 @@
+target/
+dist/
+node_modules/
+src/main/frontend/generated/
+package-lock.json
+.mvn/
